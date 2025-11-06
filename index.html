@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greetings App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icon library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container fade-in">
+        <div class="icon-container">
+            <i id="icon" class="lucide"></i>
+        </div>
+
+        <h1 id="greeting">Hello!</h1>
+        <p id="time"></p>
+
+        <div class="input-section">
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button onclick="setName()">Submit</button>
+        </div>
+
+        <h2 id="personalGreeting"></h2>
+        <p id="randomMessage" class="fade-in"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
